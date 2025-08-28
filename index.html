@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sairam VCR&nbsp;| Personal Website</title>
+    <style>
+      /* Basic reset and typography */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+        line-height: 1.6;
+        background-color: #f9f9f9;
+        color: #333;
+      }
+      h1,
+      h2,
+      h3 {
+        margin-top: 0;
+        color: #1a1a1a;
+      }
+      /* Header and navigation styling */
+      header {
+        background-color: #0d47a1;
+        color: #fff;
+        padding: 20px 10px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      nav ul li {
+        margin: 0 15px;
+      }
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.95rem;
+      }
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+      /* Section styling */
+      section {
+        padding: 60px 20px;
+        max-width: 900px;
+        margin: auto;
+      }
+      .section-title {
+        margin-bottom: 10px;
+        border-bottom: 3px solid #e0e0e0;
+        display: inline-block;
+        padding-bottom: 4px;
+      }
+      /* Lists */
+      ul.custom-list {
+        padding-left: 20px;
+      }
+      ul.custom-list li {
+        margin-bottom: 6px;
+      }
+      /* Footer */
+      footer {
+        background-color: #0d47a1;
+        color: #fff;
+        text-align: center;
+        padding: 20px 10px;
+      }
+      /* Responsive tweaks */
+      @media (max-width: 600px) {
+        nav ul li {
+          margin: 5px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Sairam VCR</h1>
+      <p>Ph.D. Student, IIT Hyderabad &nbsp;|&nbsp; Visiting Student, MBZUAI</p>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#awards">Achievements</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        I am a doctoral researcher in Artificial Intelligence at the
+        <strong>Indian Institute of Technology&nbsp;Hyderabad (IITH)</strong>, advised by
+        Dr.&nbsp;Vineeth&nbsp;N.&nbsp;Balasubramanian. My work focuses on
+        <em>computer vision, deep learning and aerial vision</em>, with
+        particular interests in tiny and oriented object detection, domain
+        generalization &amp; adaptation, and designing efficient,
+        deployable AI systems. I’m currently
+        collaborating with DRDO’s Young Scientist Laboratory and, since
+        January&nbsp;2025, serve as a visiting student at the
+        <strong>Muhammad Bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi</strong>.
+      </p>
+      <p>
+        Beyond research, I enjoy exploring real‑world applications of AI and
+        contributing to open‑source projects. This website showcases my
+        academic journey, publications, projects, achievements and more.
+      </p>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research">
+      <h2 class="section-title">Research Interests</h2>
+      <ul class="custom-list">
+        <li>Computer vision and deep learning</li>
+        <li>Aerial vision: tiny &amp; oriented object detection</li>
+        <li>Domain generalization &amp; adaptation</li>
+        <li>Efficient &amp; deployable AI systems</li>
+      </ul>
+      <p>
+        I aim to bridge the gap between theoretical advances and practical
+        deployment, enabling AI to operate reliably in diverse, real‑world
+        conditions.
+      </p>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications">
+      <h2 class="section-title">Selected Publications</h2>
+      <p>Here are some of my recent works; see my CV for the full list.</p>
+      <ul class="custom-list">
+        <li>
+          <strong>Source‑Free Domain‑Adaptive Object Detection Done Right:</strong>
+          A Noise‑Robust Approach (under submission, NeurIPS&nbsp;2025)
+        </li>
+        <li>
+          <strong>C2FDrone:</strong> Coarse‑to‑Fine Drone‑to‑Drone Detection using
+          Vision Transformer Networks, IEEE&nbsp;ICRA&nbsp;2024
+        </li>
+        <li>
+          <strong>ARUBA:</strong> An Architecture‑Agnostic Balanced Loss for Aerial Object
+          Detection, IEEE/CVF&nbsp;WACV&nbsp;2023
+        </li>
+        <li>
+          <strong>Do Models See Corruption as We See?</strong> An Item Response Theory‑based
+          study in Computer Vision, ICLR&nbsp;2023 workshop
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2 class="section-title">Projects &amp; Experience</h2>
+      <ul class="custom-list">
+        <li>
+          <strong>Full‑Stack E‑Commerce Platform:</strong> Built a dynamic online store
+          for a Hyderabad‑based organic products startup, integrating with
+          Flipkart and boosting sales by 52&nbsp;%.
+        </li>
+        <li>
+          <strong>Indian Sign Language Recognition:</strong> Developed a real‑time
+          recognition system using transfer learning and CNNs; integrated
+          TensorFlow and OpenCV into a web interface for demo deployment.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <ul class="custom-list">
+        <li>
+          <strong>Ph.D. in Artificial Intelligence</strong>, Indian Institute of
+          Technology&nbsp;Hyderabad (Aug&nbsp;2020&nbsp;– present); advisor:
+          Dr.&nbsp;Vineeth&nbsp;N.&nbsp;Balasubramanian
+        </li>
+        <li>
+          <strong>Visiting Student</strong>, MBZUAI, Abu Dhabi (Jan&nbsp;2025&nbsp;– present)
+        </li>
+        <li>
+          <strong>B.Tech. in Computer Science &amp; Engineering</strong>, IIIT
+          Tiruchirappalli (2016); graduated with a gold medal for academic
+          excellence
+        </li>
+        <li>
+          <strong>SSC (Class 10)</strong>, Triveni Talent School (2012); secured
+          state‑first rank in English
+        </li>
+      </ul>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards">
+      <h2 class="section-title">Awards &amp; Achievements</h2>
+      <ul class="custom-list">
+        <li>Research Excellence Award, IIT&nbsp;Hyderabad 2024</li>
+        <li>Oral Presentation, ICRA 2024</li>
+        <li>ICRA 2024 Paper Recognition – invited to IndoML 2024, Amazon
+          Research Days 2024 &amp; Symposium on Data for Public Good 2024
+        </li>
+        <li>Gold Medalist, IIIT&nbsp;Tiruchirappalli 2016</li>
+      </ul>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2 class="section-title">Skills &amp; Coursework</h2>
+      <ul class="custom-list">
+        <li>Programming: Python, C/C++, Bash</li>
+        <li>Deep learning frameworks: PyTorch, TensorFlow, HuggingFace
+          Transformers, Detectron2, mmDetection</li>
+        <li>Libraries &amp; tools: NumPy, SciPy, scikit‑learn, OpenCV, Pandas,
+          Matplotlib</li>
+        <li>Systems &amp; deployment: Docker, Git, Linux (Ubuntu), NVIDIA GPU
+          environments (V100, A100, DGX)</li>
+        <li>Other: digital system design, 8086 &amp; 8085 microprocessors</li>
+        <li>Key courses: Foundations of Machine Learning, Deep Learning,
+          Natural Language Processing, Probability &amp; Random Variables,
+          Linear Algebra</li>
+      </ul>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership">
+      <h2 class="section-title">Leadership &amp; Service</h2>
+      <ul class="custom-list">
+        <li>Reviewer for conferences/journals: ACM&nbsp;IKDD CODS 2025,
+          ICVGIP 2025, IJCV 2025, IET&nbsp;Computer Vision 2025, IEEE&nbsp;TAI 2025,
+          Pattern Recognition 2024–25, ACM Computing Surveys</li>
+        <li>Sub‑reviewer: IEEE&nbsp;TIP 2024, ICRA 2024, WACV 2024, NeurIPS 2023,
+          ICCV 2023, IJCAI 2023</li>
+        <li>Teaching assistant for courses including Foundations of Machine
+          Learning, Deep Learning, Sequence Models, Reinforcement Learning,
+          Introduction to Modern AI</li>
+        <li>Vice‑President &amp; Secretary, IIIT&nbsp;Tiruchirappalli Student Council
+          (2018–2020)</li>
+        <li>Student volunteer at ACML 2022 and other events</li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p>
+        I’m always happy to connect regarding collaborations, research
+        discussions or opportunities. Feel free to reach out via email or
+        follow me on GitHub.
+      </p>
+      <ul class="custom-list">
+        <li>Email: ai20resch13001 [at] iith.ac.in</li>
+        <li>GitHub: <a href="https://github.com/sairamrebbapragada" target="_blank" rel="noopener">sairamrebbapragada</a></li>
+      </ul>
+      <p>
+        A detailed version of my curriculum vitae can be found
+        <a href="/resume.pdf" download>here</a>.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025&nbsp;Sairam VCR. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
